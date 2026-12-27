@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17352f">
+  <meta name="description" content="CV de Kenza Bekkali, technicienne qualité produit et process, avec une expérience en QHSE.">
+  <title>Kenza Bekkali — CV</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202c29;
+      --muted: #6b7772;
+      --green: #17352f;
+      --green-soft: #25473e;
+      --gold: #c7a86a;
+      --paper: #fffefa;
+      --line: #e7e9e3;
+      --sidebar-width: 31%;
+      font-family: "Segoe UI", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 42px 20px;
+      color: var(--ink);
+      background: #e8f3fb;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+
+    .toolbar {
+      display: flex;
+      justify-content: flex-end;
+      width: min(100%, 1000px);
+      margin: 0 auto 14px;
+    }
+
+    .print-button {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 15px;
+      color: #fff;
+      background: var(--green);
+      border: 0;
+      border-radius: 6px;
+      font: inherit;
+      font-size: 13px;
+      cursor: pointer;
+    }
+
+    .print-button:hover { background: var(--green-soft); }
+    .print-button svg { width: 16px; height: 16px; }
+
+    .resume {
+      display: grid;
+      grid-template-columns: var(--sidebar-width) 1fr;
+      width: min(100%, 1000px);
+      min-height: 1120px;
+      margin: 0 auto;
+      overflow: hidden;
+      background: var(--paper);
+      box-shadow: 0 18px 55px rgb(28 47 40 / 13%);
+    }
+
+    .sidebar {
+      padding: 42px 30px;
+      color: #f4f5ef;
+      background: var(--green);
+    }
+
+    .portrait-wrap {
+      width: 174px;
+      height: 190px;
+      margin: 0 auto 35px;
+      overflow: hidden;
+      border: 4px solid rgb(255 255 255 / 25%);
+      border-radius: 50%;
+      background: #e5e7e6;
+    }
+
+    .portrait {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .side-section { margin-top: 31px; }
+    .side-title {
+      margin: 0 0 15px;
+      padding-bottom: 9px;
+      border-bottom: 1px solid rgb(255 255 255 / 35%);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .contact-list, .plain-list {
+      display: grid;
+      gap: 11px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .contact-item {
+      display: grid;
+      grid-template-columns: 19px minmax(0, 1fr);
+      align-items: start;
+      gap: 9px;
+      color: #e4e9e4;
+      font-size: 13px;
+      overflow-wrap: anywhere;
+    }
+
+    .contact-item svg {
+      width: 17px;
+      height: 17px;
+      margin-top: 2px;
+      color: var(--gold);
+    }
+
+    .contact-item a { color: inherit; text-decoration: none; }
+    .contact-item a:hover { color: #fff; text-decoration: underline; }
+
+    .language { margin: 13px 0; }
+    .language-label {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 6px;
+      color: #edf0eb;
+      font-size: 13px;
+    }
+
+    .language-track {
+      height: 6px;
+      overflow: hidden;
+      border-radius: 9px;
+      background: rgb(255 255 255 / 20%);
+    }
+
+    .language-level {
+      display: block;
+      height: 100%;
+      border-radius: inherit;
+      background: var(--gold);
+    }
+
+    .plain-list { gap: 9px; padding-left: 16px; list-style: disc; }
+    .plain-list li { padding-left: 2px; color: #e4e9e4; font-size: 13px; }
+    .interests { display: flex; flex-wrap: wrap; gap: 8px; padding: 0; list-style: none; }
+    .interests li {
+      padding: 5px 10px;
+      color: #f1eee5;
+      border: 1px solid rgb(255 255 255 / 28%);
+      border-radius: 20px;
+      font-size: 12px;
+    }
+
+    .content { padding: 54px 54px 48px; }
+    .identity {
+      padding-bottom: 27px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .identity-kicker {
+      margin: 0 0 7px;
+      color: #8b7446;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      margin: 0;
+      color: var(--green);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(35px, 5vw, 48px);
+      font-weight: 600;
+      letter-spacing: -.035em;
+      line-height: 1.08;
+    }
+
+    .job-title {
+      margin: 10px 0 0;
+      color: #52625b;
+      font-size: 16px;
+      font-weight: 500;
+    }
+
+    .section { margin-top: 31px; }
+    .section-heading {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin: 0 0 17px;
+      color: var(--green);
+      font-size: 15px;
+      font-weight: 750;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .section-heading::after {
+      flex: 1;
+      height: 1px;
+      content: "";
+      background: var(--line);
+    }
+
+    .profile {
+      margin: 0;
+      color: #4d5a55;
+      font-size: 14px;
+      line-height: 1.78;
+    }
+
+    .experience {
+      position: relative;
+      margin: 0 0 23px 5px;
+      padding: 0 0 0 21px;
+      border-left: 1px solid #dce2dc;
+    }
+
+    .experience:last-child { margin-bottom: 0; }
+    .experience::before {
+      position: absolute;
+      top: 5px;
+      left: -5px;
+      width: 9px;
+      height: 9px;
+      content: "";
+      border: 2px solid var(--paper);
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 1px #d6c49c;
+    }
+
+    .experience-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 5px 12px;
+    }
+
+    .experience h3, .education h3 {
+      margin: 0;
+      color: #263b34;
+      font-size: 15px;
+      font-weight: 700;
+    }
+
+    .date {
+      color: #8b7446;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .organization {
+      margin: 4px 0 9px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .experience ul {
+      display: grid;
+      gap: 5px;
+      margin: 0;
+      padding-left: 18px;
+      color: #4d5a55;
+      font-size: 13px;
+      line-height: 1.58;
+    }
+
+    .education {
+      display: grid;
+      gap: 5px;
+      margin: 0 0 17px;
+      padding-left: 16px;
+      border-left: 2px solid #ddcfac;
+    }
+
+    .education:last-child { margin-bottom: 0; }
+    .education .organization { margin: 0; }
+    .skills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .skill {
+      padding: 6px 10px;
+      color: #355047;
+      background: #f0f3ee;
+      border: 1px solid #e2e8df;
+      border-radius: 5px;
+      font-size: 12px;
+    }
+
+    @media (max-width: 720px) {
+      body { padding: 14px 10px 28px; }
+      .resume { grid-template-columns: 1fr; min-height: 0; }
+      .sidebar { padding: 30px 24px; }
+      .portrait-wrap { width: 145px; height: 158px; margin-bottom: 24px; }
+      .sidebar-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 25px; }
+      .side-section { margin-top: 22px; }
+      .content { padding: 35px 26px 40px; }
+      .identity { padding-bottom: 23px; }
+    }
+
+    @media (max-width: 430px) {
+      .sidebar-grid { grid-template-columns: 1fr; }
+      .content { padding-right: 20px; padding-left: 20px; }
+      .experience-top { display: block; }
+      .date { display: block; margin-top: 4px; }
+    }
+
+    @page { size: A4; margin: 0; }
+
+    @media print {
+      body { padding: 0; background: #fff; font-size: 10pt; }
+      .toolbar { display: none; }
+      .resume {
+        grid-template-columns: 32% 1fr;
+        width: 210mm;
+        min-height: 297mm;
+        margin: 0;
+        box-shadow: none;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+      .sidebar { padding: 12mm 8mm; }
+      .content { padding: 13mm 12mm 10mm; }
+      .portrait-wrap { width: 39mm; height: 43mm; }
+      .section { margin-top: 7mm; }
+      .experience { margin-bottom: 5mm; }
+      .profile, .experience ul { font-size: 9pt; line-height: 1.5; }
+      .side-section { margin-top: 7mm; }
+      .contact-item, .plain-list li { font-size: 8.5pt; }
+      .skill { font-size: 8pt; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <button class="print-button" type="button" onclick="window.print()" aria-label="Imprimer ou enregistrer le CV en PDF">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M7 8V3h10v5M7 17H5a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4a2 2 0 0 1-2 2h-2"/>
+        <path d="M7 14h10v7H7z"/>
+      </svg>
+      Imprimer / PDF
+    </button>
+  </div>
+
+  <article class="resume" aria-label="Curriculum vitæ de Kenza Bekkali">
+    <aside class="sidebar">
+      <div class="portrait-wrap">
+        <img class="portrait" src="images/kenza-bekkali.jpg" alt="Portrait de Kenza Bekkali">
+      </div>
+
+      <div class="sidebar-grid">
+        <section class="side-section" aria-labelledby="contact-title">
+          <h2 class="side-title" id="contact-title">Contact</h2>
+          <ul class="contact-list">
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16.5v3a2 2 0 0 1-2.2 2A19.8 19.8 0 0 1 10.2 18a19.4 19.4 0 0 1-6-6A19.8 19.8 0 0 1 1.8 3.2 2 2 0 0 1 3.8 1h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L7.7 9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1 2.6Z"/></svg>
+              <a href="tel:+212766627573">07 66 62 75 73</a>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+              <a href="mailto:Kenzabekkali72@gmail.com">Kenzabekkali72@gmail.com</a>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Fès, Maroc</span>
+            </li>
+            <li class="contact-item">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.5 18H6v-8h2.5v8ZM7.25 8.9a1.45 1.45 0 1 1 0-2.9 1.45 1.45 0 0 1 0 2.9ZM18 18h-2.5v-4c0-2.4-3-2.2-3 0v4H10v-8h2.5v1.3c1.1-2 5.5-2.1 5.5 1.9V18Z"/></svg>
+              <span>Kenza Bekkali</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="side-section" aria-labelledby="languages-title">
+          <h2 class="side-title" id="languages-title">Langues</h2>
+          <div class="language">
+            <div class="language-label"><span>Arabe</span></div>
+            <div class="language-track"><span class="language-level" style="width:100%"></span></div>
+          </div>
+          <div class="language">
+            <div class="language-label"><span>Français</span></div>
+            <div class="language-track"><span class="language-level" style="width:85%"></span></div>
+          </div>
+          <div class="language">
+            <div class="language-label"><span>Anglais</span></div>
+            <div class="language-track"><span class="language-level" style="width:58%"></span></div>
+          </div>
+        </section>
+
+        <section class="side-section" aria-labelledby="technical-title">
+          <h2 class="side-title" id="technical-title">Compétences techniques</h2>
+          <ul class="plain-list">
+            <li>Outils qualité : 5S, Ishikawa, QQOQCP, 5P, Pareto, 8D</li>
+            <li>Gestion documentaire qualité</li>
+            <li>Normes ISO 9001 et IATF 16949</li>
+          </ul>
+        </section>
+
+        <section class="side-section" aria-labelledby="personal-title">
+          <h2 class="side-title" id="personal-title">Atouts</h2>
+          <ul class="plain-list">
+            <li>Rigueur et sens de la méthode</li>
+            <li>Capacité d’analyse</li>
+            <li>Organisation et planification</li>
+            <li>Esprit d’équipe et communication efficace</li>
+            <li>Réactivité et résolution de problèmes</li>
+          </ul>
+        </section>
+
+        <section class="side-section" aria-labelledby="interests-title">
+          <h2 class="side-title" id="interests-title">Centres d’intérêt</h2>
+          <ul class="interests">
+            <li>Voyage</li>
+            <li>Cuisine</li>
+            <li>Sport</li>
+          </ul>
+        </section>
+      </div>
+    </aside>
+
+    <main class="content">
+      <header class="identity">
+        <p class="identity-kicker">Curriculum vitæ</p>
+        <h1>Kenza Bekkali</h1>
+        <p class="job-title">Qualité produit &amp; process · QHSE</p>
+      </header>
+
+      <section class="section" aria-labelledby="profile-title">
+        <h2 class="section-heading" id="profile-title">Profil</h2>
+        <p class="profile">
+          Lauréate d’une Licence en Sciences et Techniques, spécialisée en Techniques d’Analyses et Contrôle Qualité. Avec deux ans d’expérience en tant que technicienne qualité produit et process, je mets ma rigueur et mon sens de l’analyse au service de la conformité des produits, de la maîtrise des procédés et de l’amélioration continue.
+        </p>
+      </section>
+
+      <section class="section" aria-labelledby="experience-title">
+        <h2 class="section-heading" id="experience-title">Expériences professionnelles</h2>
+
+        <article class="experience">
+          <div class="experience-top">
+            <h3>Chargée QHSE</h3>
+            <time class="date" datetime="2026-07">Juillet 2026 – Aujourd’hui</time>
+          </div>
+          <p class="organization">Groupe AKDITAL · Hôpital International de Fès (HIF) &amp; Centre d’Oncologie de Fès (CIOF)</p>
+          <ul>
+            <li>Réalisation de tournées de contrôle qualité et hygiène au sein des différents services hospitaliers.</li>
+            <li>Identification des non-conformités et suivi de la mise en œuvre des actions correctives et préventives.</li>
+            <li>Gestion et suivi des réclamations patients et des événements indésirables.</li>
+            <li>Analyse des causes des dysfonctionnements et suivi des plans d’actions via le logiciel Qualios.</li>
+            <li>Suivi des indicateurs qualité et élaboration de reportings périodiques.</li>
+            <li>Sensibilisation et accompagnement du personnel aux exigences qualité, hygiène et sécurité.</li>
+            <li>Participation à la démarche d’amélioration continue et au respect des procédures internes.</li>
+          </ul>
+        </article>
+
+        <article class="experience">
+          <div class="experience-top">
+            <h3>Technicienne Qualité Produit &amp; Process</h3>
+            <span class="date">2023 – 2025</span>
+          </div>
+          <p class="organization">Sews Cabind Maroc · Berrechid</p>
+          <ul>
+            <li>Organiser et réaliser les audits Produit/Process sur les lignes de production.</li>
+            <li>Réduire les anomalies grâce à la mise en place d’actions préventives et correctives.</li>
+            <li>Analyser les défaillances avec AMDEC, QQOQCP, Ishikawa et Pareto.</li>
+            <li>Suivre les plans d’actions correctives et préventives et assurer la conformité des produits en série.</li>
+            <li>Mettre à jour la documentation qualité : procédures, fiches de poste et rapports d’audit.</li>
+            <li>Contribuer à l’amélioration continue (Kaizen, 5S) et à la gestion des réclamations clients.</li>
+          </ul>
+        </article>
+
+        <article class="experience">
+          <div class="experience-top">
+            <h3>Stage en service qualité</h3>
+            <span class="date">3 mois</span>
+          </div>
+          <p class="organization">Cabinet de courtage SOCAF · Casablanca</p>
+          <ul>
+            <li>Contribuer à la conformité des ventes d’assurance avec la réglementation et les procédures internes.</li>
+          </ul>
+        </article>
+
+        <article class="experience">
+          <div class="experience-top">
+            <h3>Stage de projet de fin d’études (PFE)</h3>
+            <span class="date">2 mois</span>
+          </div>
+          <p class="organization">LEONI · Bouznika</p>
+          <ul>
+            <li>Sujet : amélioration de la performance qualité dans la ligne de production moteur XJL, selon la démarche DMAIC.</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="education-title">
+        <h2 class="section-heading" id="education-title">Formation</h2>
+        <article class="education">
+          <h3>Licence Sciences et Techniques</h3>
+          <span class="date">2022 – 2023</span>
+          <p class="organization">Faculté des Sciences et Techniques · Settat</p>
+        </article>
+        <article class="education">
+          <h3>Diplôme des Études Universitaires en Sciences et Techniques</h3>
+          <span class="date">2021 – 2022</span>
+          <p class="organization">Faculté des Sciences et Techniques · Settat</p>
+        </article>
+      </section>
+
+      <section class="section" aria-labelledby="methods-title">
+        <h2 class="section-heading" id="methods-title">Méthodes qualité</h2>
+        <div class="skills" aria-label="Méthodes et outils qualité">
+          <span class="skill">AMDEC</span>
+          <span class="skill">Ishikawa</span>
+          <span class="skill">QQOQCP</span>
+          <span class="skill">Pareto</span>
+          <span class="skill">8D</span>
+          <span class="skill">5S</span>
+          <span class="skill">Kaizen</span>
+          <span class="skill">DMAIC</span>
+        </div>
+      </section>
+    </main>
+  </article>
+</body>
+</html>
